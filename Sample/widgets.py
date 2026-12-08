@@ -3,10 +3,12 @@ import numpy as np
 import pandas as pd
 
 # slider
+st.write("## Slider")
 x = st.slider('x')  # 👈 this is a widget
 st.write(x, 'squared is', x * x)
 
 # text input
+st.write("## Text input")
 st.text_input("Your name", key="name")
 
 # You can access the value at any point with:
